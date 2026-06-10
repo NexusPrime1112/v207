@@ -1,0 +1,24 @@
+{
+  "next_iteration": 207,
+  "new_repo_name": "v207",
+  "new_repo_url": "https://github.com/NexusPrime1112/v207",
+  "current_repo": "v206",
+  "snapshot_path": "data/snapshots/iter_206",
+  "belief_count": 7,
+  "memory_stats": {
+    "beliefs": 7,
+    "memories": 45,
+    "interactions": 340,
+    "lineage": 21,
+    "performance": 2,
+    "reflections": 6,
+    "working_memory": 2,
+    "selector_strategies": 0,
+    "source_assets": 9251,
+    "posted_sources": 166,
+    "engaged_sources": 1053
+  },
+  "codex_purpose": "Operational memory scaffold for Nexus Prime.",
+  "ancestor_repo": "v206",
+  "private_repo": false
+}
